@@ -1,7 +1,7 @@
 （交流可以用英文，所有文档中文，保留这句）
 
 ## 项目目标
-写一份用 LLM 赋能微观经济预测的中文markdown
+写一份用 LLM 赋能经济预测的中文markdown
 文件组织是 index.md + chapter1.md + ...
 
 ## 注意
